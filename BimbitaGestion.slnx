@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BimbitaGestion.Datos/BimbitaGestion.Datos.csproj" />
+  <Project Path="BimbitaGestion.Negocio/BimbitaGestion.Negocio.csproj" />
+  <Project Path="BimbitaGestion.UI/BimbitaGestion.UI.csproj" />
+</Solution>
