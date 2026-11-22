@@ -6,6 +6,7 @@ using BimbitaGestion.Data.Database;
 
 namespace BimbitaGestion.Business.Services
 {
+    // HU-01: Prueba de vinculación entre Jira y GitHub.
     /// <summary>
     /// Servicio de negocio encargado de realizar
     /// las comprobaciones relacionadas con la base de datos.
