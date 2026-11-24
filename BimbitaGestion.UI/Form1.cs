@@ -10,6 +10,8 @@ using BimbitaGestion.Business.Services;
  * 
 */
 
+// Prueba de integración entre Jira y GitHub para HU-01.
+
 namespace BimbitaGestion.UI
 {
     public partial class Form1 : Form
