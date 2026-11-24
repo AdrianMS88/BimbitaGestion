@@ -10,7 +10,7 @@ using BimbitaGestion.Business.Services;
  * 
 */
 
-// Prueba de integración entre Jira y GitHub para HU-01.
+// Prueba de integración Jira-GitHub asociada a BG-111.
 
 namespace BimbitaGestion.UI
 {
