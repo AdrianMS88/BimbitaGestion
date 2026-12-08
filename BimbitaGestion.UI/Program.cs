@@ -1,17 +1,35 @@
+using BimbitaGestion.UI.Forms;
+
 namespace BimbitaGestion.UI
 {
     internal static class Program
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+
+            try
+            {
+                using LoginForm login = new();
+
+                // Mostrar formulario de inicio de sesión.
+                if (login.ShowDialog() != DialogResult.OK)
+                    return;
+
+                // Acceso al formulario principal.
+                Application.Run(new Form1());
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "Error de aplicación",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
         }
     }
 }

@@ -1,12 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using BimbitaGestion.Datos.BaseDatos;
 
-using BimbitaGestion.Data.Database;
-
-namespace BimbitaGestion.Business.Services
+namespace BimbitaGestion.Negocio.Servicio
 {
-    // HU-01: Prueba de vinculación entre Jira y GitHub.
     /// <summary>
     /// Servicio de negocio encargado de realizar
     /// las comprobaciones relacionadas con la base de datos.
@@ -22,10 +17,11 @@ namespace BimbitaGestion.Business.Services
         /// </returns>
         public bool ComprobarConexion()
         {
-            // Delegamos la comprobación a la capa de acceso a datos.
-            // De esta forma, la lógica de conexión permanece
-            // separada de la lógica de negocio.
+            // Delegamos la comprobación a la capa de datos.
+            // La lógica de conexión permanece separada
+            // de la lógica de negocio.
             return DatabaseConnection.TestConnection();
         }
-    }
+
+            }
 }

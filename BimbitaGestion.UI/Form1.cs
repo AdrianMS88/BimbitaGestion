@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-using BimbitaGestion.Business.Services;
+using BimbitaGestion.Negocio.Servicio;
 
 /*
  * 
